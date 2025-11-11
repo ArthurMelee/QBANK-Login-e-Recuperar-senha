@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Banco - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="dark">
+
+    <!-- TÍTULO -->
+    <div class="header">
+        <h1>QBANK</h1>
+    </div>
+
+    <!-- CARTÃO DO USUÁRIO -->
+    <div class="user-card" id="userCard">
+        <div class="avatar" id="avatarInitials">FL</div>
+
+        <div class="user-details">
+            <div class="user-name" id="displayName">Fulano Ciclano</div>
+            <div class="user-cpf" id="displayCpf">***.***.104-**</div>
+        </div>
+    </div>
+
+    <!-- FORMULÁRIO -->
+    <div class="login-fields">
+        <label>Usuário</label>
+        <input id="usuario" type="text" placeholder="Digite seu usuário" oninput="updateUserCard()" autocomplete="off">
+
+        <label>Senha</label>
+        <input id="senha" type="password" placeholder="Digite sua senha">
+
+        <button class="btn" onclick="login()">Entrar</button>
+
+        <button class="link-btn" onclick="window.location.href='recuperar.html'">
+            Esqueci minha senha
+        </button>
+
+        <small class="abrir" onclick="window.location.href='criarConta.html'">Abrir Conta</small>
+    </div>
+
+</body>
+</html>
